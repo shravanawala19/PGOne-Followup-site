@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#242428" />
+      <stop offset="100%" stop-color="#0d0d0f" />
+    </linearGradient>
+    <linearGradient id="rim" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="house" x1="512" y1="220" x2="512" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#d4d4d8" />
+    </linearGradient>
+    <filter id="shadow" x="140" y="180" width="744" height="680" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Apple Squircle Tile -->
+  <rect x="24" y="24" width="976" height="976" rx="224" fill="url(#bg)" />
+  <rect x="28" y="28" width="968" height="968" rx="220" stroke="url(#rim)" stroke-width="8" />
+
+  <!-- Architectural House + Ledger Glyph -->
+  <g filter="url(#shadow)">
+    <!-- Roof & Walls -->
+    <path
+      d="M512 232L244 446C228 459 237 484 258 484H296V736C296 765 319 788 348 788H676C705 788 728 765 728 736V484H766C787 484 796 459 780 446L512 232Z"
+      fill="url(#house)"
+    />
+    <!-- Subtle Ledger Cutouts Inside House -->
+    <rect x="380" y="512" width="184" height="36" rx="18" fill="#18181b" />
+    <rect x="380" y="588" width="264" height="36" rx="18" fill="#18181b" fill-opacity="0.72" />
+    <rect x="380" y="664" width="144" height="36" rx="18" fill="#18181b" fill-opacity="0.45" />
+  </g>
+
+  <!-- Apple System Green Status Dot -->
+  <circle cx="622" cy="530" r="30" fill="#30d158" />
+</svg>
